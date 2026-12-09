@@ -11,7 +11,7 @@ Kreator **video essay psikologi & dinamika pekerja muda** di Indonesia, sekaligu
 ### Platform Resmi
 - **Personal Hub:** [esahuda9900.github.io](https://esahuda9900.github.io/)
 - **Instagram:** [@esahudarn](https://www.instagram.com/esahudarn/)
-- **TikTok:** [@why.mannn](https://www.tiktok.com/@why.mannn)
+- **TikTok:** [@esahudarn](https://www.tiktok.com/@esahudarn)
 - **YouTube:** [@esahudanugraha7038](https://www.youtube.com/@esahudanugraha7038)
 - **Facebook:** [@esahudarn](https://www.facebook.com/esahudarn/)
 - **Tugas Akhir (PNJ):** [Troubleshooting Kerusakan Piston Swash Plate pada Travel Motor Excavator LiuGong 922E](https://repository.pnj.ac.id/id/eprint/18375/)
