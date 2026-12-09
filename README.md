@@ -1,16 +1,17 @@
-## Hi there 👋
+# Halo, gua Esahuda (Esahuda Rizqi Nugraha)
 
-<!--
-**esahuda9900/esahuda9900** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Kreator **video essay psikologi & dinamika pekerja muda** di Indonesia, sekaligus **Technical Warranty Administrator** di industri alat berat (PT Indo Traktor Utama) dan lulusan D3 Teknik Mesin Politeknik Negeri Jakarta.
 
-Here are some ideas to get you started:
+🌐 **Website / Personal Hub:** [https://esahuda9900.github.io/](https://esahuda9900.github.io/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Fokus & Minat
+- **Konten & Storytelling:** Video essay psikologi sehari-hari, behavioral economics, quote cards reflektif, serta motion graphics & animasi 2D/3D berbasis kode (HTML5/CSS/JS, Remotion, Three.js).
+- **Teknik & Otomasi:** Heavy equipment warranty, Excel & Macro/VBA automation, SOLIDWORKS CAD, dan AI workflow.
+
+### Platform Resmi
+- **Personal Hub:** [esahuda9900.github.io](https://esahuda9900.github.io/)
+- **Instagram:** [@esahudarn](https://www.instagram.com/esahudarn/)
+- **TikTok:** [@why.mannn](https://www.tiktok.com/@why.mannn)
+- **YouTube:** [@esahudanugraha7038](https://www.youtube.com/@esahudanugraha7038)
+- **Facebook:** [@esahudarn](https://www.facebook.com/esahudarn/)
+- **Tugas Akhir (PNJ):** [Troubleshooting Kerusakan Piston Swash Plate pada Travel Motor Excavator LiuGong 922E](https://repository.pnj.ac.id/id/eprint/18375/)
