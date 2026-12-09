@@ -1,11 +1,11 @@
 # Halo, gua Esahuda (Esahuda Rizqi Nugraha)
 
-Kreator **video essay psikologi & dinamika pekerja muda** di Indonesia, sekaligus **Technical Warranty Administrator** di industri alat berat (PT Indo Traktor Utama) dan lulusan D3 Teknik Mesin Politeknik Negeri Jakarta.
+Kreator **video essay psikologi dan realita pekerja muda** di Indonesia, sekaligus **Technical Warranty Administrator** di industri alat berat (PT Indo Traktor Utama) dan lulusan D3 Teknik Mesin Politeknik Negeri Jakarta.
 
 🌐 **Website / Personal Hub:** [https://esahuda9900.github.io/](https://esahuda9900.github.io/)
 
 ### Fokus & Minat
-- **Konten & Storytelling:** Video essay psikologi sehari-hari, behavioral economics, quote cards reflektif, serta motion graphics & animasi 2D/3D berbasis kode (HTML5/CSS/JS, Remotion, Three.js).
+- **Konten & Storytelling:** Video essay psikologi sehari-hari, behavioral economics, quote cards, serta motion graphics dan animasi 2D/3D berbasis kode (HTML5/CSS/JS, Remotion, Three.js).
 - **Teknik & Otomasi:** Heavy equipment warranty, Excel & Macro/VBA automation, SOLIDWORKS CAD, dan AI workflow.
 
 ### Platform Resmi
