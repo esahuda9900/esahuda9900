@@ -10,6 +10,7 @@ Kreator **video essay psikologi & dinamika pekerja muda** di Indonesia, sekaligu
 
 ### Platform Resmi
 - **Personal Hub:** [esahuda9900.github.io](https://esahuda9900.github.io/)
+- **LinkedIn:** [Esahuda Rizqi Nugraha](https://www.linkedin.com/in/esahudanugraha/)
 - **Instagram:** [@esahudarn](https://www.instagram.com/esahudarn/)
 - **TikTok:** [@esahudarn](https://www.tiktok.com/@esahudarn)
 - **YouTube:** [@esahudarn](https://www.youtube.com/@esahudarn)
